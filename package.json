@@ -1,0 +1,17 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "**INTRODUCTION TO TYPESCRIPT**\r Understanding JS\r *JS* --> high level, dynamically typed programming language used to build interactive applications\r  ---> used for user interactivity and reactivity",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "types": "./index.d.ts",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
