@@ -15,11 +15,11 @@ console.log(numbers)
 let bools=[true,false,false]
 bools.push()
 
-
+// union
 let arr:(string|number|boolean)[]=[
     "Mike",23,true,"Anne",false,23.566
 ]
 
-
+// tuple
 let arr2:[string,boolean,number]=["Kevin",true,500]
 

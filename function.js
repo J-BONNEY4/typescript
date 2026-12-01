@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function calculateDiscount(price, discountPercent = 10) {
     return price - (price * discountPercent) / 100;
 }
@@ -28,3 +29,4 @@ console.log(getGrade(65));
 console.log(getGrade(52));
 console.log(getGrade(45));
 console.log(getGrade(20));
+//# sourceMappingURL=function.js.map
