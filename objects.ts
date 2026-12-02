@@ -37,7 +37,7 @@ let student4:student={
 
 type Username=string
 let name:Username="Anne"
-type scores=number[]
+type scores=number[];
 let scores:scores=[60,70,90]
 
 // interface(An interface defines the structure an object must follow.)
@@ -90,8 +90,19 @@ function createStudent():{name:string;age:number;}{
         age:27
     }
 }
-
-
+type Vehicle={
+    readonly no_of_doors:number;
+    engine_size?:string
+}
+type Toyota={
+    year_of_manu:number
+}
+type prado= Toyota & Vehicle
+let car1:prado={
+    no_of_doors:4,
+    engine_size:"2000cc",
+    year_of_manu:2019
+}
 
 type Product={
     name:string
@@ -116,3 +127,38 @@ let product2:Product={
 }
 console.log(calculateTotal(product1))
 console.log(calculateTotal(product2))
+function getProductNAme(product:Product):string{
+    return product.name
+}
+console.log(getProductNAme(product1))
+console.log(car1)
+
+
+type Employee={
+    name:string
+    age:number
+    salary:number
+}
+
+let Employee1:Employee={
+    name:"Duncan",
+    age:40,
+    salary:1000000
+}
+function displayEmployee(employee:Employee):void{
+    console.log(employee.name)
+    console.log(employee.age)
+    console.log(employee.salary)
+
+}
+displayEmployee({
+    name:"Sarah",
+    age:28,
+    salary:85000
+})
+
+function calculateAnnualSalary(employee:Employee):number{
+    return employee.salary*12
+}
+displayEmployee(Employee1)
+console.log(calculateAnnualSalary(Employee1))
